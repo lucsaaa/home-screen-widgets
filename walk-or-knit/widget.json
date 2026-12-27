@@ -1,0 +1,33 @@
+{
+ "skill": "55f45c6a.9b691d0b",
+ "harness": "1.1",
+ "name": "Walk or Knit",
+ "prompt": "Make a Home Screen widget that describes me, whatever you know about me. What would you do? I like useful information and quick access, also when it's just pretty. This is how my home screen looks: clear frosted icons on a petrol to warm brown wallpaper. The cards suggest concrete things, each with a link: a hike route, a song, a video, a knitting pattern. Surprise me.",
+ "look": {
+  "idea": "When to walk today, and which Luca",
+  "level": 3,
+  "style": "Knitted day",
+  "hero": "The dry and light hours for a walk, or Knit",
+  "archetype": "chart",
+  "palette": "petrol for a walk, warm brown for a knitting day, white ink, coral stitches",
+  "type": "default"
+ },
+ "hosts": [
+  "api.open-meteo.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 60
+  },
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  }
+ ]
+}

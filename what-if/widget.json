@@ -1,0 +1,18 @@
+{"skill": "55f45c6a.84da0d39", "harness": "1.1", 
+  "name": "What If",
+  "prompt": "Create two more widgets for me, very useful based on what you know about me, but different from the knit weather, and much more creative. This one: an idea machine for my maker and event work. Three odd ingredients, spin them, hold one, get a pitch, keep the good ones.",
+  "look": {
+    "idea": "Three odd ingredients for one new idea",
+    "level": 4,
+    "style": "Magnet words",
+    "hero": "The three ingredients on magnets, then the pitch",
+    "archetype": "tiles",
+    "palette": "flat plum, white ink, see-through white magnets, apricot for the idea",
+    "type": "default"
+  },
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{"kind": "clock", "origin": "inferred", "every": 1440}]
+}

@@ -1,0 +1,26 @@
+{
+ "skill": "55f45c6a.807abe0d",
+ "harness": "1.1",
+ "name": "Owls in the Moss",
+ "prompt": "Create two more widgets for me, very useful based on what you know about me, but different from the knit weather, and much more creative. This one: Norwegian idioms with their English twins, with the funny literal meaning and how to use them at work. Also explain in short what each idiom means, in the small size too, and show a fantasy creature that matches me in place of the owl.",
+ "look": {
+  "idea": "One Norwegian idiom and its English twin",
+  "level": 3,
+  "style": "The literal thing",
+  "hero": "The idiom, what it means, and a moss wolf that carries the literal thing",
+  "archetype": "picture",
+  "palette": "flat forest green, white ink, butter yellow for the literal thing and the twin",
+  "type": "default"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
